@@ -1,7 +1,7 @@
 # Legacy Camera Software
 
-Firmware, software, drivers and manuals for legacy cameras, digital backs and lenses
-(Hasselblad H, Phase One P/P+ and 645DF, Mamiya ZD, Leaf, Kodak DCS Pro Back, Zeiss Touit).
+The last firmware, software and manuals for legacy cameras, digital backs and lenses
+(Hasselblad H, Phase One P/P+ and 645DF, Mamiya ZD, Kodak DCS Pro Back 645, Zeiss Touit).
 
 The files are in [Releases](https://github.com/kristoffer-trolle/LegacyCameraSoftware/releases), one release per system.
 
